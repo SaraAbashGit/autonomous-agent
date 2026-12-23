@@ -1,0 +1,233 @@
+2026-11-14 00:00:02.000 [INFO ] [system] Nightly backup started (db=furniture_store_prod)
+2026-11-14 00:14:37.000 [INFO ] [system] Nightly backup completed size=985MB duration=874s
+2026-11-14 06:00:00.000 [INFO ] [system] Application started version=3.8.2 env=production
+2026-11-14 08:45:00.000 [INFO ] [auth-service] Branch JLM-02 opened, POS terminals online=4/4
+2026-11-14 08:49:00.000 [INFO ] [auth-service] Branch BSV-04 opened, POS terminals online=4/4
+2026-11-14 08:50:00.000 [INFO ] [auth-service] Branch TLV-01 opened, POS terminals online=4/4
+2026-11-14 08:51:00.000 [INFO ] [auth-service] Branch HFA-03 opened, POS terminals online=4/4
+2026-11-14 09:02:17.991 [INFO ] [order-service] Order created order_id=ORD-48241 branch=TLV-01 sku=SKU-1002 product="Velvet 3-Seat Sofa Grey" qty=1 total=5290.00 ILS user=support_eli
+2026-11-14 09:02:18.171 [ERROR] [inventory-service] Insufficient stock sku=SKU-1002 requested=1 available=0 order_id=ORD-48241
+2026-11-14 09:02:18.251 [WARN ] [order-service] Order moved to BACKORDER order_id=ORD-48241
+2026-11-14 09:03:23.796 [INFO ] [delivery-service] Delivery completed order_id=ORD-48152 city="Jerusalem" assembly=YES
+2026-11-14 09:08:47.008 [INFO ] [auth-service] User login success user=warehouse_yossi ip=192.168.2.200
+2026-11-14 09:10:42.815 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 09:13:44.694 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 09:19:00.950 [WARN ] [api-gateway] GET /api/v1/products/search latency=796ms status=200
+2026-11-14 09:19:54.084 [INFO ] [order-service] Order created order_id=ORD-48242 branch=TLV-01 sku=SKU-1010 product="Kids Desk Adjustable" qty=1 total=760.00 ILS user=warehouse_yossi
+2026-11-14 09:19:54.234 [INFO ] [inventory-service] Stock reserved sku=SKU-1010 qty=1 remaining=49
+2026-11-14 09:22:03.355 [INFO ] [order-service] Order created order_id=ORD-48243 branch=TLV-01 sku=SKU-1009 product="TV Stand Industrial" qty=1 total=1150.00 ILS user=sales_yaakov
+2026-11-14 09:22:03.505 [INFO ] [inventory-service] Stock reserved sku=SKU-1009 qty=1 remaining=53
+2026-11-14 09:26:46.814 [DEBUG] [api-gateway] GET /api/v1/products/search latency=582ms status=200
+2026-11-14 09:31:44.040 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 09:38:36.842 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 09:43:11.500 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 09:47:57.367 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48225 city="Modiin" date=2026-11-16 truck=TRK-03
+2026-11-14 09:53:48.518 [INFO ] [order-service] Order created order_id=ORD-48244 branch=BSV-04 sku=SKU-1010 product="Kids Desk Adjustable" qty=1 total=760.00 ILS user=manager_david
+2026-11-14 09:53:48.668 [INFO ] [inventory-service] Stock reserved sku=SKU-1010 qty=1 remaining=48
+2026-11-14 09:59:34.061 [INFO ] [payment-service] Payment approved order_id=ORD-48242 amount=760.00 ILS method=CREDIT_CARD tx_id=TX222851168
+2026-11-14 10:05:49.727 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 10:10:10.189 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 10:13:44.036 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48124 city="Petah Tikva" date=2026-11-21 truck=TRK-03
+2026-11-14 10:17:36.012 [INFO ] [order-service] Order created order_id=ORD-48245 branch=TLV-01 sku=SKU-1002 product="Velvet 3-Seat Sofa Grey" qty=1 total=5290.00 ILS user=support_eli
+2026-11-14 10:17:36.192 [ERROR] [inventory-service] Insufficient stock sku=SKU-1002 requested=1 available=0 order_id=ORD-48245
+2026-11-14 10:17:36.272 [WARN ] [order-service] Order moved to BACKORDER order_id=ORD-48245
+2026-11-14 10:19:03.454 [INFO ] [order-service] Order created order_id=ORD-48246 branch=HFA-03 sku=SKU-1003 product="Walnut Bookshelf 5-Tier" qty=1 total=1290.00 ILS user=sales_shimon
+2026-11-14 10:19:03.604 [INFO ] [inventory-service] Stock reserved sku=SKU-1003 qty=1 remaining=16
+2026-11-14 10:25:26.579 [INFO ] [delivery-service] Delivery completed order_id=ORD-48113 city="Bnei Brak" assembly=YES
+2026-11-14 10:29:06.685 [INFO ] [auth-service] User login success user=warehouse_yossi ip=192.168.1.170
+2026-11-14 10:33:52.914 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 10:39:17.290 [INFO ] [order-service] Order created order_id=ORD-48247 branch=BSV-04 sku=SKU-1010 product="Kids Desk Adjustable" qty=1 total=760.00 ILS user=manager_david
+2026-11-14 10:39:17.440 [INFO ] [inventory-service] Stock reserved sku=SKU-1010 qty=1 remaining=47
+2026-11-14 10:44:45.287 [WARN ] [api-gateway] GET /api/v1/products/search latency=743ms status=200
+2026-11-14 10:51:02.136 [INFO ] [inventory-service] Stock received sku=SKU-1003 qty=13 supplier=SUP-14 new_total=29
+2026-11-14 10:54:35.495 [INFO ] [order-service] Order created order_id=ORD-48248 branch=TLV-01 sku=SKU-1010 product="Kids Desk Adjustable" qty=2 total=1520.00 ILS user=cashier_moshe
+2026-11-14 10:54:35.645 [INFO ] [inventory-service] Stock reserved sku=SKU-1010 qty=2 remaining=45
+2026-11-14 10:56:28.253 [WARN ] [auth-service] User login failed user=admin ip=192.168.0.193 reason=INVALID_PASSWORD
+2026-11-14 11:01:39.473 [INFO ] [payment-service] Payment approved order_id=ORD-48243 amount=1150.00 ILS method=CASH tx_id=TX434618074
+2026-11-14 11:08:28.805 [DEBUG] [api-gateway] GET /api/v1/products/search latency=173ms status=200
+2026-11-14 11:10:27.966 [INFO ] [order-service] Return request order_id=ORD-48120 reason="changed mind"
+2026-11-14 11:14:54.643 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48206 city="Bnei Brak" date=2026-11-20 truck=TRK-01
+2026-11-14 11:18:31.083 [INFO ] [order-service] Order created order_id=ORD-48249 branch=TLV-01 sku=SKU-1009 product="TV Stand Industrial" qty=1 total=1150.00 ILS user=support_eli
+2026-11-14 11:18:31.233 [INFO ] [inventory-service] Stock reserved sku=SKU-1009 qty=1 remaining=52
+2026-11-14 11:21:03.487 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 11:21:46.696 [INFO ] [payment-service] Payment approved order_id=ORD-48244 amount=760.00 ILS method=BANK_TRANSFER tx_id=TX410791488
+2026-11-14 11:25:13.818 [INFO ] [order-service] Order created order_id=ORD-48250 branch=BSV-04 sku=SKU-1003 product="Walnut Bookshelf 5-Tier" qty=1 total=1290.00 ILS user=sales_yaakov
+2026-11-14 11:25:13.968 [INFO ] [inventory-service] Stock reserved sku=SKU-1003 qty=1 remaining=28
+2026-11-14 11:30:26.538 [INFO ] [payment-service] Payment approved order_id=ORD-48246 amount=1290.00 ILS method=CREDIT_CARD tx_id=TX896760809
+2026-11-14 11:31:27.984 [INFO ] [order-service] Order created order_id=ORD-48251 branch=BSV-04 sku=SKU-1006 product="Coffee Table Marble Top" qty=2 total=3380.00 ILS user=cashier_avi
+2026-11-14 11:31:28.134 [INFO ] [inventory-service] Stock reserved sku=SKU-1006 qty=2 remaining=19
+2026-11-14 11:38:11.639 [WARN ] [delivery-service] Delivery delayed order_id=ORD-48203 city="Tel Aviv" reason="customer not home"
+2026-11-14 11:40:19.459 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 11:46:53.400 [INFO ] [payment-service] Payment approved order_id=ORD-48247 amount=760.00 ILS method=CREDIT_CARD tx_id=TX732295732
+2026-11-14 11:50:58.936 [INFO ] [order-service] Order created order_id=ORD-48252 branch=JLM-02 sku=SKU-1012 product="Shoe Cabinet Slim" qty=1 total=540.00 ILS user=manager_david
+2026-11-14 11:50:59.086 [INFO ] [inventory-service] Stock reserved sku=SKU-1012 qty=1 remaining=13
+2026-11-14 11:54:29.733 [INFO ] [order-service] Order created order_id=ORD-48253 branch=HFA-03 sku=SKU-1009 product="TV Stand Industrial" qty=1 total=1150.00 ILS user=cashier_avi
+2026-11-14 11:54:29.883 [INFO ] [inventory-service] Stock reserved sku=SKU-1009 qty=1 remaining=51
+2026-11-14 11:58:09.477 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 12:00:49.582 [INFO ] [order-service] Order created order_id=ORD-48254 branch=TLV-01 sku=SKU-1003 product="Walnut Bookshelf 5-Tier" qty=1 total=1290.00 ILS user=warehouse_yossi
+2026-11-14 12:00:49.732 [INFO ] [inventory-service] Stock reserved sku=SKU-1003 qty=1 remaining=27
+2026-11-14 12:03:00.556 [DEBUG] [api-gateway] GET /api/v1/products/search latency=595ms status=200
+2026-11-14 12:08:29.334 [INFO ] [auth-service] User login success user=sales_shimon ip=192.168.5.82
+2026-11-14 12:10:26.784 [INFO ] [order-service] Order created order_id=ORD-48255 branch=HFA-03 sku=SKU-1011 product="Recliner Armchair Leather" qty=1 total=2890.00 ILS user=support_eli
+2026-11-14 12:10:26.934 [INFO ] [inventory-service] Stock reserved sku=SKU-1011 qty=1 remaining=25
+2026-11-14 12:16:08.841 [INFO ] [payment-service] Payment approved order_id=ORD-48248 amount=1520.00 ILS method=CASH tx_id=TX140380477
+2026-11-14 12:17:18.218 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 12:23:29.102 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 12:29:23.710 [WARN ] [delivery-service] Delivery delayed order_id=ORD-48248 city="Netanya" reason="customer not home"
+2026-11-14 12:36:22.627 [INFO ] [order-service] Order created order_id=ORD-48256 branch=JLM-02 sku=SKU-1006 product="Coffee Table Marble Top" qty=2 total=3380.00 ILS user=warehouse_yossi
+2026-11-14 12:36:22.777 [INFO ] [inventory-service] Stock reserved sku=SKU-1006 qty=2 remaining=17
+2026-11-14 12:37:34.088 [INFO ] [order-service] Order created order_id=ORD-48257 branch=JLM-02 sku=SKU-1012 product="Shoe Cabinet Slim" qty=1 total=540.00 ILS user=sales_shimon
+2026-11-14 12:37:34.238 [INFO ] [inventory-service] Stock reserved sku=SKU-1012 qty=1 remaining=12
+2026-11-14 12:38:34.341 [INFO ] [inventory-service] Stock received sku=SKU-1009 qty=10 supplier=SUP-15 new_total=61
+2026-11-14 12:42:25.280 [INFO ] [payment-service] Payment approved order_id=ORD-48249 amount=1150.00 ILS method=CASH tx_id=TX156227043
+2026-11-14 12:48:28.942 [INFO ] [payment-service] Payment approved order_id=ORD-48250 amount=1290.00 ILS method=CREDIT_CARD tx_id=TX515070154
+2026-11-14 12:51:34.200 [INFO ] [order-service] Return request order_id=ORD-48185 reason="damaged in transit"
+2026-11-14 12:57:12.879 [INFO ] [order-service] Order created order_id=ORD-48258 branch=JLM-02 sku=SKU-1005 product="King Size Bed Frame" qty=2 total=8380.00 ILS user=sales_shimon
+2026-11-14 12:57:13.029 [INFO ] [inventory-service] Stock reserved sku=SKU-1005 qty=2 remaining=24
+2026-11-14 13:02:00.000 [ERROR] [payment-service] Payment gateway unreachable provider=CardCom error="Connection timed out after 30000ms"
+2026-11-14 13:02:01.000 [ERROR] [payment-service] Circuit breaker OPEN for provider=CardCom
+2026-11-14 13:02:57.604 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 13:08:23.989 [WARN ] [auth-service] User login failed user=sales_shimon ip=192.168.1.173 reason=INVALID_PASSWORD
+2026-11-14 13:15:03.837 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 13:21:14.523 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48104 city="Petah Tikva" date=2026-11-17 truck=TRK-03
+2026-11-14 13:26:02.719 [ERROR] [payment-service] Payment failed order_id=ORD-48251 amount=3380.00 ILS method=BANK_TRANSFER code=CARD_DECLINED
+2026-11-14 13:31:02.508 [INFO ] [auth-service] User login success user=admin ip=192.168.5.88
+2026-11-14 13:36:58.642 [INFO ] [auth-service] User login success user=cashier_moshe ip=192.168.1.48
+2026-11-14 13:43:33.431 [WARN ] [auth-service] User login failed user=cashier_moshe ip=192.168.5.114 reason=INVALID_PASSWORD
+2026-11-14 13:44:35.851 [ERROR] [payment-service] Payment failed order_id=ORD-48252 amount=540.00 ILS method=INSTALLMENTS code=INSUFFICIENT_FUNDS
+2026-11-14 13:49:05.090 [INFO ] [auth-service] User login success user=manager_david ip=192.168.3.233
+2026-11-14 13:51:24.466 [INFO ] [inventory-service] Stock received sku=SKU-1008 qty=14 supplier=SUP-16 new_total=47
+2026-11-14 13:56:22.006 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48151 city="Rehovot" date=2026-11-18 truck=TRK-01
+2026-11-14 14:02:30.498 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 14:09:15.364 [INFO ] [delivery-service] Delivery completed order_id=ORD-48172 city="Jerusalem" assembly=YES
+2026-11-14 14:12:14.824 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 14:16:37.917 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 14:21:08.822 [ERROR] [payment-service] Payment failed order_id=ORD-48253 amount=1150.00 ILS method=INSTALLMENTS code=INSUFFICIENT_FUNDS
+2026-11-14 14:25:00.063 [ERROR] [payment-service] Payment failed order_id=ORD-48254 amount=1290.00 ILS method=CASH code=GATEWAY_TIMEOUT
+2026-11-14 14:25:05.063 [WARN ] [payment-service] Retrying payment order_id=ORD-48254 attempt=2/3
+2026-11-14 14:26:30.922 [INFO ] [inventory-service] Stock received sku=SKU-1003 qty=9 supplier=SUP-10 new_total=36
+2026-11-14 14:29:37.861 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 14:36:19.341 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48120 city="Tel Aviv" date=2026-11-17 truck=TRK-05
+2026-11-14 14:43:11.964 [INFO ] [auth-service] User login success user=cashier_avi ip=192.168.2.62
+2026-11-14 14:46:26.088 [INFO ] [order-service] Order created order_id=ORD-48259 branch=TLV-01 sku=SKU-1011 product="Recliner Armchair Leather" qty=2 total=5780.00 ILS user=sales_yaakov
+2026-11-14 14:46:26.238 [INFO ] [inventory-service] Stock reserved sku=SKU-1011 qty=2 remaining=23
+2026-11-14 14:48:02.944 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 14:54:06.471 [INFO ] [auth-service] User login success user=cashier_moshe ip=192.168.2.111
+2026-11-14 14:54:47.100 [ERROR] [payment-service] Payment failed order_id=ORD-48255 amount=2890.00 ILS method=BANK_TRANSFER code=CARD_DECLINED
+2026-11-14 14:58:00.000 [INFO ] [payment-service] Circuit breaker CLOSED for provider=CardCom, service restored downtime=1h56m
+2026-11-14 14:59:56.098 [ERROR] [payment-service] Payment failed order_id=ORD-48256 amount=3380.00 ILS method=INSTALLMENTS code=CARD_DECLINED
+2026-11-14 15:06:01.494 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 15:06:49.859 [DEBUG] [api-gateway] GET /api/v1/products/search latency=366ms status=200
+2026-11-14 15:13:45.531 [WARN ] [auth-service] User login failed user=sales_shimon ip=192.168.1.13 reason=INVALID_PASSWORD
+2026-11-14 15:17:26.090 [INFO ] [payment-service] Payment approved order_id=ORD-48257 amount=540.00 ILS method=INSTALLMENTS tx_id=TX613818935
+2026-11-14 15:23:29.276 [WARN ] [db-pool] Connection pool usage high active=47/50
+2026-11-14 15:28:03.313 [INFO ] [payment-service] Payment approved order_id=ORD-48258 amount=8380.00 ILS method=BANK_TRANSFER tx_id=TX438868427
+2026-11-14 15:31:21.840 [ERROR] [payment-service] Payment failed order_id=ORD-48259 amount=5780.00 ILS method=CASH code=INSUFFICIENT_FUNDS
+2026-11-14 15:33:39.132 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48184 city="Bnei Brak" date=2026-11-18 truck=TRK-04
+2026-11-14 15:37:43.893 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48186 city="Haifa" date=2026-11-19 truck=TRK-03
+2026-11-14 15:42:49.166 [WARN ] [db-pool] Connection pool usage high active=42/50
+2026-11-14 15:47:09.782 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 15:52:29.082 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48183 city="Bnei Brak" date=2026-11-20 truck=TRK-06
+2026-11-14 15:56:47.252 [INFO ] [inventory-service] Stock received sku=SKU-1008 qty=6 supplier=SUP-15 new_total=53
+2026-11-14 16:02:41.697 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48119 city="Ashdod" date=2026-11-21 truck=TRK-06
+2026-11-14 16:04:43.672 [INFO ] [order-service] Order created order_id=ORD-48260 branch=TLV-01 sku=SKU-1001 product="Oak Dining Table 180cm" qty=1 total=3490.00 ILS user=support_eli
+2026-11-14 16:04:43.822 [INFO ] [inventory-service] Stock reserved sku=SKU-1001 qty=1 remaining=32
+2026-11-14 16:07:24.469 [WARN ] [auth-service] User login failed user=sales_shimon ip=192.168.3.245 reason=INVALID_PASSWORD
+2026-11-14 16:12:54.502 [INFO ] [auth-service] User login success user=support_eli ip=192.168.2.97
+2026-11-14 16:17:22.283 [INFO ] [order-service] Order created order_id=ORD-48261 branch=BSV-04 sku=SKU-1009 product="TV Stand Industrial" qty=1 total=1150.00 ILS user=cashier_moshe
+2026-11-14 16:17:22.433 [INFO ] [inventory-service] Stock reserved sku=SKU-1009 qty=1 remaining=60
+2026-11-14 16:20:42.948 [INFO ] [payment-service] Payment approved order_id=ORD-48260 amount=3490.00 ILS method=CREDIT_CARD tx_id=TX635844374
+2026-11-14 16:25:48.344 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 16:28:43.137 [INFO ] [payment-service] Payment approved order_id=ORD-48261 amount=1150.00 ILS method=BANK_TRANSFER tx_id=TX406635834
+2026-11-14 16:35:19.075 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 16:37:01.213 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 16:39:10.133 [INFO ] [inventory-service] Stock received sku=SKU-1011 qty=15 supplier=SUP-15 new_total=38
+2026-11-14 16:45:53.199 [INFO ] [auth-service] User login success user=manager_david ip=192.168.2.219
+2026-11-14 16:47:53.927 [INFO ] [inventory-service] Stock received sku=SKU-1006 qty=12 supplier=SUP-11 new_total=29
+2026-11-14 16:50:16.738 [INFO ] [order-service] Order created order_id=ORD-48262 branch=HFA-03 sku=SKU-1001 product="Oak Dining Table 180cm" qty=1 total=3490.00 ILS user=support_eli
+2026-11-14 16:50:16.888 [INFO ] [inventory-service] Stock reserved sku=SKU-1001 qty=1 remaining=31
+2026-11-14 16:54:56.560 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 17:00:50.465 [INFO ] [order-service] Order created order_id=ORD-48263 branch=BSV-04 sku=SKU-1007 product="Wardrobe 3-Door White" qty=2 total=7580.00 ILS user=manager_david
+2026-11-14 17:00:50.615 [INFO ] [inventory-service] Stock reserved sku=SKU-1007 qty=2 remaining=11
+2026-11-14 17:05:00.308 [INFO ] [auth-service] User login success user=cashier_moshe ip=192.168.2.166
+2026-11-14 17:06:17.768 [INFO ] [delivery-service] Delivery completed order_id=ORD-48132 city="Netanya" assembly=YES
+2026-11-14 17:08:31.554 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 17:13:29.486 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 17:18:34.642 [INFO ] [payment-service] Payment approved order_id=ORD-48262 amount=3490.00 ILS method=CASH tx_id=TX342096876
+2026-11-14 17:22:12.612 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 17:23:32.868 [INFO ] [order-service] Order created order_id=ORD-48264 branch=TLV-01 sku=SKU-1003 product="Walnut Bookshelf 5-Tier" qty=1 total=1290.00 ILS user=manager_david
+2026-11-14 17:23:33.018 [INFO ] [inventory-service] Stock reserved sku=SKU-1003 qty=1 remaining=35
+2026-11-14 17:28:30.524 [INFO ] [order-service] Order created order_id=ORD-48265 branch=TLV-01 sku=SKU-1003 product="Walnut Bookshelf 5-Tier" qty=1 total=1290.00 ILS user=cashier_moshe
+2026-11-14 17:28:30.674 [INFO ] [inventory-service] Stock reserved sku=SKU-1003 qty=1 remaining=34
+2026-11-14 17:29:24.607 [INFO ] [order-service] Order created order_id=ORD-48266 branch=BSV-04 sku=SKU-1011 product="Recliner Armchair Leather" qty=1 total=2890.00 ILS user=manager_david
+2026-11-14 17:29:24.757 [INFO ] [inventory-service] Stock reserved sku=SKU-1011 qty=1 remaining=37
+2026-11-14 17:35:21.261 [INFO ] [order-service] Order created order_id=ORD-48267 branch=BSV-04 sku=SKU-1011 product="Recliner Armchair Leather" qty=1 total=2890.00 ILS user=manager_david
+2026-11-14 17:35:21.411 [INFO ] [inventory-service] Stock reserved sku=SKU-1011 qty=1 remaining=36
+2026-11-14 17:38:07.085 [WARN ] [db-pool] Connection pool usage high active=44/50
+2026-11-14 17:42:39.159 [INFO ] [inventory-service] Stock received sku=SKU-1008 qty=18 supplier=SUP-17 new_total=71
+2026-11-14 17:47:16.367 [INFO ] [payment-service] Payment approved order_id=ORD-48263 amount=7580.00 ILS method=CASH tx_id=TX442863363
+2026-11-14 17:54:12.248 [INFO ] [payment-service] Payment approved order_id=ORD-48264 amount=1290.00 ILS method=BANK_TRANSFER tx_id=TX652955706
+2026-11-14 17:59:39.356 [INFO ] [payment-service] Payment approved order_id=ORD-48265 amount=1290.00 ILS method=CREDIT_CARD tx_id=TX366200875
+2026-11-14 18:01:31.455 [INFO ] [order-service] Order created order_id=ORD-48268 branch=JLM-02 sku=SKU-1010 product="Kids Desk Adjustable" qty=2 total=1520.00 ILS user=sales_yaakov
+2026-11-14 18:01:31.605 [INFO ] [inventory-service] Stock reserved sku=SKU-1010 qty=2 remaining=43
+2026-11-14 18:03:33.288 [INFO ] [payment-service] Payment approved order_id=ORD-48266 amount=2890.00 ILS method=BANK_TRANSFER tx_id=TX635008544
+2026-11-14 18:08:36.766 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48227 city="Tel Aviv" date=2026-11-19 truck=TRK-05
+2026-11-14 18:13:11.755 [ERROR] [payment-service] Payment failed order_id=ORD-48267 amount=2890.00 ILS method=CREDIT_CARD code=GATEWAY_TIMEOUT
+2026-11-14 18:13:16.755 [WARN ] [payment-service] Retrying payment order_id=ORD-48267 attempt=2/3
+2026-11-14 18:18:57.658 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 18:22:04.207 [INFO ] [order-service] Order created order_id=ORD-48269 branch=HFA-03 sku=SKU-1007 product="Wardrobe 3-Door White" qty=1 total=3790.00 ILS user=cashier_avi
+2026-11-14 18:22:04.357 [INFO ] [inventory-service] Stock reserved sku=SKU-1007 qty=1 remaining=10
+2026-11-14 18:28:56.581 [DEBUG] [api-gateway] GET /api/v1/products/search latency=166ms status=200
+2026-11-14 18:33:01.633 [INFO ] [auth-service] User login success user=warehouse_yossi ip=192.168.2.143
+2026-11-14 18:36:08.708 [INFO ] [payment-service] Payment approved order_id=ORD-48268 amount=1520.00 ILS method=CASH tx_id=TX769200551
+2026-11-14 18:42:37.333 [INFO ] [order-service] Order created order_id=ORD-48270 branch=HFA-03 sku=SKU-1007 product="Wardrobe 3-Door White" qty=1 total=3790.00 ILS user=cashier_avi
+2026-11-14 18:42:37.483 [INFO ] [inventory-service] Stock reserved sku=SKU-1007 qty=1 remaining=9
+2026-11-14 18:48:03.294 [INFO ] [payment-service] Payment approved order_id=ORD-48269 amount=3790.00 ILS method=BANK_TRANSFER tx_id=TX530986098
+2026-11-14 18:52:59.335 [INFO ] [order-service] Order created order_id=ORD-48271 branch=BSV-04 sku=SKU-1012 product="Shoe Cabinet Slim" qty=1 total=540.00 ILS user=cashier_moshe
+2026-11-14 18:52:59.485 [INFO ] [inventory-service] Stock reserved sku=SKU-1012 qty=1 remaining=11
+2026-11-14 18:58:04.802 [INFO ] [order-service] Order created order_id=ORD-48272 branch=JLM-02 sku=SKU-1006 product="Coffee Table Marble Top" qty=1 total=1690.00 ILS user=cashier_moshe
+2026-11-14 18:58:04.952 [INFO ] [inventory-service] Stock reserved sku=SKU-1006 qty=1 remaining=28
+2026-11-14 19:02:06.433 [INFO ] [order-service] Return request order_id=ORD-48251 reason="changed mind"
+2026-11-14 19:07:06.281 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48244 city="Bnei Brak" date=2026-11-16 truck=TRK-03
+2026-11-14 19:10:35.970 [INFO ] [order-service] Order created order_id=ORD-48273 branch=TLV-01 sku=SKU-1010 product="Kids Desk Adjustable" qty=1 total=760.00 ILS user=sales_yaakov
+2026-11-14 19:10:36.120 [INFO ] [inventory-service] Stock reserved sku=SKU-1010 qty=1 remaining=42
+2026-11-14 19:16:21.455 [INFO ] [payment-service] Payment approved order_id=ORD-48270 amount=3790.00 ILS method=CREDIT_CARD tx_id=TX283085932
+2026-11-14 19:21:30.099 [INFO ] [order-service] Return request order_id=ORD-48137 reason="wrong color"
+2026-11-14 19:22:26.685 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 19:24:43.704 [INFO ] [delivery-service] Delivery completed order_id=ORD-48138 city="Ashdod" assembly=YES
+2026-11-14 19:28:54.217 [WARN ] [api-gateway] GET /api/v1/products/search latency=873ms status=200
+2026-11-14 19:35:46.280 [INFO ] [inventory-service] Stock received sku=SKU-1009 qty=15 supplier=SUP-17 new_total=75
+2026-11-14 19:40:55.665 [INFO ] [payment-service] Payment approved order_id=ORD-48271 amount=540.00 ILS method=INSTALLMENTS tx_id=TX467570835
+2026-11-14 19:46:15.027 [INFO ] [inventory-service] Stock received sku=SKU-1010 qty=20 supplier=SUP-13 new_total=62
+2026-11-14 19:49:01.312 [INFO ] [auth-service] User login success user=warehouse_yossi ip=192.168.2.199
+2026-11-14 19:52:09.033 [INFO ] [order-service] Order created order_id=ORD-48274 branch=HFA-03 sku=SKU-1006 product="Coffee Table Marble Top" qty=2 total=3380.00 ILS user=support_eli
+2026-11-14 19:52:09.183 [INFO ] [inventory-service] Stock reserved sku=SKU-1006 qty=2 remaining=26
+2026-11-14 19:57:35.989 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 20:00:43.113 [INFO ] [auth-service] User login success user=sales_yaakov ip=192.168.3.211
+2026-11-14 20:04:20.090 [DEBUG] [api-gateway] GET /api/v1/products/search latency=417ms status=200
+2026-11-14 20:05:21.384 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 20:08:59.330 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48222 city="Beer Sheva" date=2026-11-20 truck=TRK-03
+2026-11-14 20:14:27.042 [INFO ] [payment-service] Payment approved order_id=ORD-48272 amount=1690.00 ILS method=BANK_TRANSFER tx_id=TX819228743
+2026-11-14 20:19:38.273 [WARN ] [auth-service] User login failed user=admin ip=192.168.0.107 reason=INVALID_PASSWORD
+2026-11-14 20:23:08.007 [WARN ] [delivery-service] Delivery delayed order_id=ORD-48101 city="Netanya" reason="customer not home"
+2026-11-14 20:25:08.423 [WARN ] [auth-service] User login failed user=support_eli ip=192.168.3.168 reason=INVALID_PASSWORD
+2026-11-14 20:27:31.197 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 20:30:37.858 [INFO ] [order-service] Order created order_id=ORD-48275 branch=TLV-01 sku=SKU-1011 product="Recliner Armchair Leather" qty=1 total=2890.00 ILS user=cashier_avi
+2026-11-14 20:30:38.008 [INFO ] [inventory-service] Stock reserved sku=SKU-1011 qty=1 remaining=35
+2026-11-14 20:32:47.285 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 20:33:46.141 [INFO ] [payment-service] Payment approved order_id=ORD-48273 amount=760.00 ILS method=BANK_TRANSFER tx_id=TX410812797
+2026-11-14 20:34:45.150 [INFO ] [payment-service] Payment approved order_id=ORD-48274 amount=3380.00 ILS method=CASH tx_id=TX788603957
+2026-11-14 20:40:03.686 [INFO ] [delivery-service] Delivery scheduled order_id=ORD-48229 city="Modiin" date=2026-11-16 truck=TRK-03
+2026-11-14 20:42:07.434 [INFO ] [delivery-service] Delivery completed order_id=ORD-48147 city="Tel Aviv" assembly=YES
+2026-11-14 20:45:19.015 [INFO ] [inventory-service] Stock received sku=SKU-1003 qty=17 supplier=SUP-16 new_total=51
+2026-11-14 20:50:22.350 [INFO ] [order-service] Order created order_id=ORD-48276 branch=BSV-04 sku=SKU-1003 product="Walnut Bookshelf 5-Tier" qty=1 total=1290.00 ILS user=cashier_avi
+2026-11-14 20:50:22.500 [INFO ] [inventory-service] Stock reserved sku=SKU-1003 qty=1 remaining=50
+2026-11-14 20:53:48.308 [INFO ] [payment-service] Payment approved order_id=ORD-48275 amount=2890.00 ILS method=INSTALLMENTS tx_id=TX909340042
+2026-11-14 20:56:45.284 [INFO ] [payment-service] Payment approved order_id=ORD-48276 amount=1290.00 ILS method=CASH tx_id=TX843854609
+2026-11-14 20:59:25.347 [INFO ] [inventory-service] Stock received sku=SKU-1005 qty=10 supplier=SUP-16 new_total=34
+2026-11-14 21:03:00.000 [INFO ] [order-service] Branch BSV-04 closed, daily summary orders=28 revenue=86971.00 ILS
+2026-11-14 21:04:00.000 [INFO ] [order-service] Branch HFA-03 closed, daily summary orders=18 revenue=100676.00 ILS
+2026-11-14 21:05:56.861 [DEBUG] [api-gateway] Health check OK services=7/7
+2026-11-14 21:06:00.000 [INFO ] [order-service] Branch JLM-02 closed, daily summary orders=33 revenue=66947.00 ILS
+2026-11-14 21:12:00.000 [INFO ] [order-service] Branch TLV-01 closed, daily summary orders=17 revenue=76671.00 ILS
+2026-11-14 23:30:00.000 [INFO ] [system] Scheduled job finished job=inventory_sync status=SUCCESS

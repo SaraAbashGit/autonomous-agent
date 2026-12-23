@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>קליינט ל-OpenAI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        #chat {
+            border: 1px solid #ccc;
+            padding: 10px;
+            height: 300px;
+            overflow-y: scroll;
+        }
+        #userInput {
+            width: 100%;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>קליינט ל-OpenAI</h1>
+<div id="chat"></div>
+<input type="text" id="userInput" placeholder="הקלד את השאלה שלך...">
+<button id="sendBtn">שלח</button>
+
+<script>
+    const chatDiv = document.getElementById('chat');
+    const userInput = document.getElementById('userInput');
+    const sendBtn = document.getElementById('sendBtn');
+
+    sendBtn.addEventListener('click', async () => {
+        const input = userInput.value;
+        if (input) {
+            appendMessage('User: ' + input);
+            await sendRequest(input);
+            userInput.value = '';}
+        });
+
+    function appendMessage(message) {
+        const messageDiv = document.createElement('div');
+        messageDiv.textContent = message;
+        chatDiv.appendChild(messageDiv);
+        chatDiv.scrollTop = chatDiv.scrollHeight; // גלילה למטה
+    }
+
+    async function sendRequest(userInput) {
+        const response = await fetch('/api/chat', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ message: userInput }),
+        });
+
+        const data = await response.json();
+        appendMessage('Assistant: ' + data.response);
+    }
+</script>
+
+</body>
+</html>
